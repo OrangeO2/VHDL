@@ -1,0 +1,34 @@
+# Local scratch and generated build output
+/tmp/
+/build/
+**/impl*/
+**/work/
+**/simulation/work/
+
+# Simulator output
+*.vcd
+*.ghw
+*.wlf
+work-obj*.cf
+transcript
+vsim.wlf
+*.log
+
+# FPGA programming/build output
+*.jed
+*.bit
+*.bin
+*.ngd
+*.ncd
+*.prf
+
+# Office, editor and OS temporary files
+~$*
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.pyc

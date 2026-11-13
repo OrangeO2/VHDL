@@ -1,0 +1,18 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.vhd text eol=lf
+*.vhdl text eol=lf
+*.py text eol=lf
+*.tcl text eol=lf
+*.lpf text eol=lf
+*.sdc text eol=lf
+*.doc binary
+*.docx binary
+*.pdf binary
+*.pptx binary
+*.zip binary
+
+# Preserve the supplied reference files, including their original line endings.
+docs/2026硬件描述语言与系统仿真-实验要求书与参考资料2/** -text
