@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliProject version="3.2" title="breath_led" device="LCMXO2-4000HC-4MG132C" default_implementation="impl1">
+    <Implementation title="impl1" dir="impl1" synthesis="lse" default_strategy="Strategy1">
+        <Options def_top="breath_led"/>
+        <Source name="../../common/key_debounce.vhd" type="VHDL" type_short="VHDL"/>
+        <Source name="../rtl/breath_led.vhd" type="VHDL" type_short="VHDL"><Options top_module="breath_led"/></Source>
+        <Source name="../constraints/board.lpf" type="Logic Preference" type_short="LPF"/>
+    </Implementation>
+    <Strategy name="Strategy1" file="strategy.sty"/>
+</BaliProject>

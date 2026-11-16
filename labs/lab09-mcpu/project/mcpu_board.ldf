@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliProject version="3.2" title="mcpu_board" device="LCMXO2-4000HC-4MG132C" default_implementation="impl1">
+    <Implementation title="impl1" dir="impl1" synthesis="lse" default_strategy="Strategy1">
+        <Options def_top="mcpu_board"/>
+        <Source name="../rtl/programs.vhd" type="VHDL" type_short="VHDL"/>
+        <Source name="../rtl/sram64kx8.vhd" type="VHDL" type_short="VHDL"/>
+        <Source name="../rtl/cpu2system.vhd" type="VHDL" type_short="VHDL"/>
+        <Source name="../rtl/mcpu_board.vhd" type="VHDL" type_short="VHDL"><Options top_module="mcpu_board"/></Source>
+        <Source name="../constraints/board.lpf" type="Logic Preference" type_short="LPF"/>
+    </Implementation>
+    <Strategy name="Strategy1" file="strategy.sty"/>
+</BaliProject>

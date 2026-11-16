@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliProject version="3.2" title="digital_clock" device="LCMXO2-4000HC-4MG132C" default_implementation="impl1">
+    <Implementation title="impl1" dir="impl1" synthesis="lse" default_strategy="Strategy1">
+        <Options def_top="digital_clock"/>
+        <Source name="../../common/key_debounce.vhd" type="VHDL" type_short="VHDL"/>
+        <Source name="../../common/board_keys.vhd" type="VHDL" type_short="VHDL"/>
+        <Source name="../../common/display_595.vhd" type="VHDL" type_short="VHDL"/>
+        <Source name="../rtl/digital_clock.vhd" type="VHDL" type_short="VHDL"><Options top_module="digital_clock"/></Source>
+        <Source name="../constraints/board.lpf" type="Logic Preference" type_short="LPF"/>
+    </Implementation>
+    <Strategy name="Strategy1" file="strategy.sty"/>
+</BaliProject>
+

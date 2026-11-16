@@ -22,6 +22,9 @@ vsim.wlf
 *.ncd
 *.prf
 
+# Local FPGA tool licenses
+*.lic
+
 # Office, editor and OS temporary files
 ~$*
 *.tmp

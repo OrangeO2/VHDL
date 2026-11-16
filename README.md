@@ -36,7 +36,9 @@
 
 ## 当前进度
 
-已整理课程要求、评分和原始资料，建立工程与报告目录约定。限选实验尚未选定，自编实验代码尚未开始。
+本组选题为[实验一键入系统](labs/lab01-keypad/README.md)、[实验二呼吸灯](labs/lab02-breath/README.md)、[实验三交通指示系统](labs/lab03-traffic/README.md)和[实验九简易 CPU](labs/lab09-mcpu/README.md)。四项均已通过 GHDL 自检并生成 Diamond 下载文件。实验九已在核心板验证原例、修改 RAM 后的结果、最小公倍数扩展和 KEY2 复位。各实验的操作方法、波形和板测结果见对应工程说明。
+
+另已完成[实验四数字时钟](labs/lab04-clock/README.md)和[实验六温度计](labs/lab06-temperature/README.md)，两个补充实验均已在同一块底板上运行。时钟记录含第 2 位数码管缺段的定位过程，温度计记录含摄氏、华氏及历史温度的实测值。
 
 ## 使用
 
