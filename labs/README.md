@@ -35,6 +35,8 @@ labs/
 & 'C:\gtkwave\bin\gtkwave.exe' '.\build\ghdl\tb_keypad.ghw'
 ```
 
+注意：本机 GTKWave 3.3.100 无法读取 GHDL 0.31 生成的 GHW（报 `ghw_read_type: unknown type 36`），查看波形请改用 VCD 输出，例如运行 `ghdl -r --std=93 tb_keypad --assert-level=error --vcd=tb_keypad.vcd` 后打开 `build/ghdl/tb_keypad.vcd`。六个实验的真实运行截图与完整复现步骤见[仿真运行截图](../reports/第046组/仿真截图/README.md)。
+
 ## Diamond 下载
 
 1. 在 Diamond 3.12 打开对应实验的 `project/*.ldf`，确认器件为 `LCMXO2-4000HC-4MG132C`。Process 视图选 Export Files 下的 JEDEC File 并运行，完成综合、映射、布局布线和导出。本机已用 12 MHz 正式参数生成了六个工程的 JEDEC。要重新导出，可在仓库根目录运行：

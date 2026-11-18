@@ -10,6 +10,7 @@
 - [综合实验报告（PDF）](第046组/VHDL实验报告第046组_组长程源渊.pdf)
 - [可编辑的 Word 报告](第046组/VHDL实验报告第046组_组长程源渊.docx)
 - [代码附件（ZIP）](第046组/VHDL实验报告附件代码第046组_组长程源渊.zip)
+- [仿真运行截图（GHDL 终端 + GTKWave 波形）](第046组/仿真截图/README.md)
 - [实验一按键消抖与更新波形](lab01-keypad/waveform.png) · [实验二包络与 PWM 波形](lab02-breath/waveform.png)
 
 ## 报告内容
