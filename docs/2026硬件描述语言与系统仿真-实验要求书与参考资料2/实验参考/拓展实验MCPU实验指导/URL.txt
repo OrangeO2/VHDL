@@ -1,3 +1,0 @@
-https://github.com/cpldcpu/MCPU
-https://jeelabs.org/2017/11/tfoc---a-minimal-computer/
-https://opencores.org/projects/mcpu
